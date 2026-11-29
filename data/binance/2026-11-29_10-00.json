@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-29T10:00:00.007Z",
+  "exchange": "Binance",
+  "data": [
+    {
+      "token": "AAVE",
+      "apy": "97.50"
+    },
+    {
+      "token": "ADA",
+      "apy": "70.16"
+    },
+    {
+      "token": "ASTER",
+      "apy": "52.47"
+    },
+    {
+      "token": "AVAX",
+      "apy": "85.28"
+    },
+    {
+      "token": "BCH",
+      "apy": "41.11"
+    },
+    {
+      "token": "BNB",
+      "apy": "134.97"
+    },
+    {
+      "token": "BNSOL",
+      "apy": "38.41"
+    },
+    {
+      "token": "BTC",
+      "apy": "273.24"
+    },
+    {
+      "token": "DOGE",
+      "apy": "112.76"
+    },
+    {
+      "token": "DOT",
+      "apy": "32.72"
+    },
+    {
+      "token": "ENA",
+      "apy": "94.52"
+    },
+    {
+      "token": "ETH",
+      "apy": "390.91"
+    },
+    {
+      "token": "GRAM",
+      "apy": "58.68"
+    },
+    {
+      "token": "HYPE",
+      "apy": "261.14"
+    },
+    {
+      "token": "LTC",
+      "apy": "76.86"
+    },
+    {
+      "token": "NEAR",
+      "apy": "106.10"
+    },
+    {
+      "token": "PAXG",
+      "apy": "37.80"
+    },
+    {
+      "token": "SOL",
+      "apy": "246.27"
+    },
+    {
+      "token": "SUI",
+      "apy": "74.56"
+    },
+    {
+      "token": "UNI",
+      "apy": "105.85"
+    },
+    {
+      "token": "WBETH",
+      "apy": "111.80"
+    },
+    {
+      "token": "XAUT",
+      "apy": "74.60"
+    },
+    {
+      "token": "XRP",
+      "apy": "77.08"
+    },
+    {
+      "token": "ZEC",
+      "apy": "153.05"
+    }
+  ]
+}
