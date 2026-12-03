@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-03T10:00:00.008Z",
+  "exchange": "OKX",
+  "data": [
+    {
+      "token": "APT",
+      "apy": "341.35"
+    },
+    {
+      "token": "AVNT",
+      "apy": "364.35"
+    },
+    {
+      "token": "BCH",
+      "apy": "321.60"
+    },
+    {
+      "token": "BETH",
+      "apy": "672.30"
+    },
+    {
+      "token": "BTC",
+      "apy": "812.92"
+    },
+    {
+      "token": "DOGE",
+      "apy": "301.45"
+    },
+    {
+      "token": "ETC",
+      "apy": "300.89"
+    },
+    {
+      "token": "ETH",
+      "apy": "766.46"
+    },
+    {
+      "token": "FIL",
+      "apy": "260.95"
+    },
+    {
+      "token": "HYPE",
+      "apy": "463.23"
+    },
+    {
+      "token": "LINK",
+      "apy": "200.09"
+    },
+    {
+      "token": "LTC",
+      "apy": "143.90"
+    },
+    {
+      "token": "NIGHT",
+      "apy": "321.39"
+    },
+    {
+      "token": "OKB",
+      "apy": "159.96"
+    },
+    {
+      "token": "OKSOL",
+      "apy": "260.63"
+    },
+    {
+      "token": "PEPE",
+      "apy": "281.42"
+    },
+    {
+      "token": "PUMP",
+      "apy": "402.20"
+    },
+    {
+      "token": "RLUSD",
+      "apy": "766.46"
+    },
+    {
+      "token": "SOL",
+      "apy": "260.59"
+    },
+    {
+      "token": "SUI",
+      "apy": "321.11"
+    },
+    {
+      "token": "TRUMP",
+      "apy": "151.78"
+    },
+    {
+      "token": "UNI",
+      "apy": "280.61"
+    },
+    {
+      "token": "USDC",
+      "apy": "755.87"
+    },
+    {
+      "token": "USDG",
+      "apy": "756.06"
+    },
+    {
+      "token": "USDT",
+      "apy": "738.12"
+    },
+    {
+      "token": "WLD",
+      "apy": "260.12"
+    },
+    {
+      "token": "WLFI",
+      "apy": "280.69"
+    },
+    {
+      "token": "xAAPL",
+      "apy": "19.80"
+    },
+    {
+      "token": "xAMD",
+      "apy": "424.07"
+    },
+    {
+      "token": "xAMZN",
+      "apy": "83.79"
+    },
+    {
+      "token": "xARM",
+      "apy": "424.61"
+    },
+    {
+      "token": "XAUT",
+      "apy": "85.79"
+    },
+    {
+      "token": "xAVGO",
+      "apy": "242.68"
+    },
+    {
+      "token": "xBE",
+      "apy": "282.81"
+    },
+    {
+      "token": "xCBRS",
+      "apy": "283.27"
+    },
+    {
+      "token": "xCOIN",
+      "apy": "424.76"
+    },
+    {
+      "token": "xCRCL",
+      "apy": "544.90"
+    },
+    {
+      "token": "xCRWV",
+      "apy": "424.56"
+    },
+    {
+      "token": "xDELL",
+      "apy": "404.95"
+    },
+    {
+      "token": "xEWY",
+      "apy": "222.12"
+    },
+    {
+      "token": "xGOOGL",
+      "apy": "201.72"
+    },
+    {
+      "token": "xHOOD",
+      "apy": "262.96"
+    },
+    {
+      "token": "xINTC",
+      "apy": "280.69"
+    },
+    {
+      "token": "xIREN",
+      "apy": "364.98"
+    },
+    {
+      "token": "xLITE",
+      "apy": "485.05"
+    },
+    {
+      "token": "xMETA",
+      "apy": "145.66"
+    },
+    {
+      "token": "xMRVL",
+      "apy": "546.07"
+    },
+    {
+      "token": "xMSFT",
+      "apy": "113.39"
+    },
+    {
+      "token": "xMSTR",
+      "apy": "223.24"
+    },
+    {
+      "token": "xMU",
+      "apy": "422.52"
+    },
+    {
+      "token": "xNBIS",
+      "apy": "361.61"
+    },
+    {
+      "token": "xNVDA",
+      "apy": "384.30"
+    },
+    {
+      "token": "xORCL",
+      "apy": "403.35"
+    },
+    {
+      "token": "XPL",
+      "apy": "463.39"
+    },
+    {
+      "token": "xPLTR",
+      "apy": "202.46"
+    },
+    {
+      "token": "xQQQ",
+      "apy": "133.52"
+    },
+    {
+      "token": "xRKLB",
+      "apy": "384.92"
+    },
+    {
+      "token": "XRP",
+      "apy": "163.25"
+    },
+    {
+      "token": "xSKHY",
+      "apy": "322.78"
+    },
+    {
+      "token": "xSMCI",
+      "apy": "464.70"
+    },
+    {
+      "token": "xSNDK",
+      "apy": "547.08"
+    },
+    {
+      "token": "xSNOW",
+      "apy": "324.94"
+    },
+    {
+      "token": "xSOXL",
+      "apy": "504.02"
+    },
+    {
+      "token": "xSOXS",
+      "apy": "321.11"
+    },
+    {
+      "token": "xSPCX",
+      "apy": "262.10"
+    },
+    {
+      "token": "xSPY",
+      "apy": "49.59"
+    },
+    {
+      "token": "xTSLA",
+      "apy": "220.21"
+    },
+    {
+      "token": "ZEC",
+      "apy": "361.69"
+    }
+  ]
+}
